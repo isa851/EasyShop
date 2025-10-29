@@ -1,0 +1,49 @@
+.card { 
+    width: 30%;
+    border: 1px solid #581C8780;
+    border-radius: 15px;
+    padding: 20px;  
+    margin: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    &_link {
+        text-decoration: none !important;
+    }
+
+      &_h1 {
+            font-size: 20px;
+            font-weight: 500;
+            color: #000000;
+            text-decoration: none;
+
+        }
+
+    &_content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+      
+        &_p {
+            font-size: 16px;
+            font-weight: 400;
+            color: #000000;
+            width: 100%;
+            margin-bottom: 20px;
+            margin-top: 20px;
+
+            
+        }
+
+        &_img {
+            width: 100px;
+            height: 80px;
+        }
+    }
+}

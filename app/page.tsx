@@ -1,6 +1,12 @@
+'use client';
+import Banner from "./widgets/banner/Banner";
+import Statistics from "./widgets/statistics/Statistics";
 
 export default function Home() {
   return (
-   <h1>Home page</h1>
+    <div>
+       <Banner />
+       <Statistics />
+    </div>
   );
 }

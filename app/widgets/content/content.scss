@@ -1,0 +1,16 @@
+.content {
+    &_card {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    &_h1{
+        font-size: 30px;    
+        font-weight: 500;
+        color: #581C87;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        text-align: center;
+
+    }   
+}
